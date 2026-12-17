@@ -1,0 +1,44 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (raw recordings stay local; small samples are kept)
+*.bin
+*.csv
+!data/sample/*.csv
+*.json
+plots/
+figures/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Credentials (if accidentally committed)
+credentials.h
+config.h
